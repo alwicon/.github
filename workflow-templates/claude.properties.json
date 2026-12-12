@@ -1,0 +1,6 @@
+{
+  "name": "Claude Code",
+  "description": "Lets @claude work on issues and pull requests. A human always merges.",
+  "iconName": "octicon copilot",
+  "categories": ["Automation"]
+}

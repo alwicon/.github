@@ -1,0 +1,6 @@
+{
+  "name": "Dependabot auto-merge (patch only)",
+  "description": "Squash-merges Dependabot patch updates after green checks.",
+  "iconName": "octicon dependabot",
+  "categories": ["Automation"]
+}
