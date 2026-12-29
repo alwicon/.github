@@ -1,3 +1,5 @@
+<img src="assets/profile-banner.png" alt="Alexander Wittmann Consulting" width="100%">
+
 # Alexander Wittmann Consulting GmbH
 
 Senior software engineering for German enterprises with 15+ years of
@@ -15,4 +17,5 @@ We deliver with agentic development: coding agents for speed, a senior
 engineer for review and accountability.
 
 [alexanderwittmann.io](https://alexanderwittmann.io) ·
+[LinkedIn](https://www.linkedin.com/in/lxwtmn) ·
 [Security policy](https://github.com/alwicon/.github/blob/main/SECURITY.md)
