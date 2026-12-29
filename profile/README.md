@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.png" alt="Alexander Wittmann Consulting" width="100%">
+<img src="https://github.com/alwicon/.github/raw/main/profile/assets/profile-banner.png" alt="Alexander Wittmann Consulting" width="100%">
 
 # Alexander Wittmann Consulting GmbH
 
